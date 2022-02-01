@@ -11,3 +11,8 @@
 6. Publish to npm:
     - In `ui/library/dist` directory, run `npm publish`. If this is successful, npm will print out package details as a success message.
     - Within a couple minutes of successfully publishing, you will be able to pull the newest version of our library into your project! 🥳 
+
+
+***
+
+Resource: [how to format a version number](https://semver.org/)
